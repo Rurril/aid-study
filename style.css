@@ -38,6 +38,8 @@ h2{font-size:clamp(24px,3.8vw,36px);text-align:center;line-height:1.4;margin-bot
 .band{max-width:none;background:var(--navy);color:#fff}
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:0 auto}
 .chat{background:#252938;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.compare.extra{margin-top:20px}
+.chat .file{display:block;margin-bottom:8px;padding:7px 10px;border-radius:8px;background:rgba(0,0,0,.2);font-size:13px;overflow-wrap:anywhere}
 .chat.good{outline:2px solid var(--c)}
 .chat h3{font-size:15px;color:#aeb3c0}
 .chat p{padding:11px 15px;border-radius:14px;max-width:88%;font-size:14px}
