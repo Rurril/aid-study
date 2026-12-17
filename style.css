@@ -76,6 +76,18 @@ details p{color:var(--mut);margin-top:10px}
 footer{text-align:center;padding:32px 24px;font-size:13px;color:var(--mut)}
 .bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 24px));display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 10px 10px 20px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:14px;box-shadow:0 8px 30px #0002;font-size:14px}
 .bar .btn{padding:13px 24px;white-space:nowrap}
+.pasth{text-align:center}
+.log{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:40px}
+.log img{border-radius:16px}
+.log span{font-size:13px;font-weight:700;color:var(--c)}
+.log h3{font-size:21px;margin:4px 0 12px}
+.log dt{font-size:13px;font-weight:700;color:var(--mut);margin-top:10px}
+.flow{list-style:none;max-width:720px;margin:0 auto}
+.flow li{display:grid;grid-template-columns:64px 90px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #eee}
+.flow b{color:var(--c)}
+h2.gap{margin-top:72px}
+.back{text-align:center;margin-top:20px;color:var(--mut)}
+@media(max-width:720px){.log{grid-template-columns:1fr;gap:14px}.flow li{grid-template-columns:52px 1fr}.flow span{grid-column:2}}
 @media(max-width:720px){
   section{padding:64px 20px}
   .cards,.why,.compare,.values,.past{grid-template-columns:1fr}
