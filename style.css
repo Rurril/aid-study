@@ -78,6 +78,7 @@ footer{text-align:center;padding:32px 24px;font-size:13px;color:var(--mut)}
 .bar .btn{padding:13px 24px;white-space:nowrap}
 .pasth{text-align:center}
 .log{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:40px}
+.log.noimg{grid-template-columns:1fr;max-width:640px;margin-left:auto;margin-right:auto}
 .log img{border-radius:16px}
 .log span{font-size:13px;font-weight:700;color:var(--c)}
 .log h3{font-size:21px;margin:4px 0 12px}
